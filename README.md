@@ -1,23 +1,19 @@
-
 <div align="center">
 
-# Hey there, I'm Salwyn Christopher 👋
+<h3>Hey there, I'm Salwyn Christopher 👋</h3>
 
-### B.Tech Computer Science Graduate | Full-Stack Developer | Data Analyst
+**B.Tech Computer Science Graduate | Full-Stack Developer | Data Analyst | Business Analyst**
 
-Building practical web applications, exploring data-driven solutions, and learning through hands-on projects.
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Full-Stack+Development;Data+Analysis;Building+Real-World+Projects;Open+to+New+Opportunities" alt="Typing SVG" />
+Building practical web applications and exploring data-driven solutions through hands-on projects.
 
 </div>
 
- 
-
 <div align="center">
 
-## 👨‍💻 About Me
+<h3>👨‍💻 About Me</h3>
 
 </div>
+
 
 I'm a B.Tech Computer Science graduate from India with an interest in full-stack development, data analysis, and building applications that solve practical problems.
 
