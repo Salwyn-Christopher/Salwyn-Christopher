@@ -1,32 +1,32 @@
-<div align="center">
- 
-# Hey there, I'm Salwyn Christopher👋🚀
- 
-### B.TECH CS Student | Data Analyst | MERN-Stack Developer | Open for Opportunities
 
-  
+<div align="center">
+
+# Hey there, I'm Salwyn Christopher 👋🚀
+
+### B.Tech Computer Science Graduate | Data Analyst | MERN Stack Developer | Open to Opportunities
+
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Building+real-world+projects;Data+Analyst;MERN+Stack+Developer;Always+learning+new+things;Looking+for+internships+%26+jobs" alt="Typing SVG" />
+
+</div>
 
 ---
 
 <div align="center">
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
 </div>
 
-<div align="left">
+I'm a B.Tech Computer Science graduate from India with a passion for building practical applications and solving real-world problems through technology.
 
-I'm a Graduated B.Tech Computer Science student in India. It's been a balancing act between staying on top of coursework and spending most of my time building things that actually work and ship. Right now, I'm **actively hunting for internships or full-time roles** where I can write real code and learn from people who know way more than I do.
+My journey has been a balance between academic learning and building projects that actually work and ship. Right now, I'm **actively looking for internships and full-time opportunities** where I can contribute, write meaningful code, and learn from experienced professionals.
 
-💡 Currently working on **ethishop** - an e-commerce platform analyzing products for sustainability  
-🌱 Learning backend optimization, deployment, DevOps practices, and data analysis workflows 
-💬 Ask me about React, Node.js, MongoDB, web development, or data analysis
-📊 Also interested in Data Analyst, Business Analyst, and Product/Data-driven roles
-⚡ Fun fact: I rely heavily on Stack Overflow and debugging at 2 AM  
-📧 Reach me: **Open to opportunities!**
-
-</div>
+- 💡 Currently working on **ethishop** — an e-commerce platform analyzing products for sustainability.
+- 🌱 Learning backend optimization, deployment, DevOps practices, and data analysis workflows.
+- 💬 Ask me about React, Node.js, MongoDB, web development, or data analysis.
+- 📊 Interested in Data Analyst, Business Analyst, and Product/Data-driven roles.
+- ⚡ Fun fact: I rely heavily on Stack Overflow and debugging at 2 AM.
+- 📧 **Open to internships and full-time opportunities!**
 
 ---
 
@@ -34,60 +34,85 @@ I'm a Graduated B.Tech Computer Science student in India. It's been a balancing 
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Salwyn-Christopher&theme=dark&timezone=Asia%2FKolkata&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
-</p>
+<img src="./profile/streak.svg" alt="GitHub Streak" width="70%" />
 
-<br>
+<br/>
+
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="GitHub Profile Details" width="98%" />
+
+<br/>
+
+<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repositories per Language" width="49%" />
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most Commit Language" width="49%" />
+
+<br/>
+
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Statistics" width="49%" />
+<img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive Time" width="49%" />
 
 </div>
 
 ---
-## 🛠️ Tech Stack
 
 <div align="center">
 
+## 🛠️ Tech Stack
+
+### Languages & Frontend
+
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
+### Backend & Database
+
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+
+### Currently Exploring
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+
 </div>
 
 ---
+
 <div align="center">
 
 ## 💡 What I'm Working On
 
 </div>
 
-<div align="left">
+Most of my time right now goes into **ethishop** — an e-commerce platform I'm building that scores products based on how sustainable and ethical they are.
 
-Most of my time right now goes into **ethishop**—it's an e-commerce platform I'm building that scores products based on how sustainable and ethical they are. Think *“Is this brand treating workers fairly?”* or *“Is the supply chain transparent?”*.
+Think *"Is this brand treating workers fairly?"* or *"Is the supply chain transparent?"*
 
-It started as an idea and is now turning into a full-stack project where I'm working on backend problems I never touched in class—like optimizing MongoDB queries so the app doesn’t slow down, handling authentication properly, and figuring out deployment without breaking everything.
+It started as an idea and is now turning into a full-stack project where I'm working on backend challenges I never touched in class — like optimizing MongoDB queries, handling authentication properly, and figuring out deployment without breaking everything.
 
-I've also built a few other things along the way: a chat app, some automation scripts, and small utilities that seemed useful at the time. Some of them actually work pretty well.
-
-</div>
+I've also built a few other things along the way: a chat app, automation scripts, and small utilities that seemed useful at the time. Some of them actually work pretty well!
 
 ---
 
 <div align="center">
 
-## 📊 Featured Projects
+## 🚀 Featured Projects
 
-</div>
+<a href="https://github.com/Salwyn-Christopher/ethical-shopping-platform">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Salwyn-Christopher&repo=ethical-shopping-platform&theme=tokyonight&hide_border=true" alt="Ethical Shopping Platform" width="49%" />
+</a>
 
-<div align="left">
+<a href="https://github.com/Salwyn-Christopher/Chat-App">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Salwyn-Christopher&repo=Chat-App&theme=tokyonight&hide_border=true" alt="Chat App" width="49%" />
+</a>
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Salwyn-Christopher&repo=ethical-shopping-platform&theme=tokyonight&hide_border=true"/>
+<br/>
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Salwyn-Christopher&repo=Chat-App&theme=tokyonight&hide_border=true"/>
+[![View All Repositories](https://img.shields.io/badge/View_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Salwyn-Christopher?tab=repositories)
 
 </div>
 
@@ -99,15 +124,12 @@ I've also built a few other things along the way: a chat app, some automation sc
 
 </div>
 
-<div align="left">
-
 - 📊 Advanced MongoDB optimization and indexing
 - 🐳 Docker and containerization
-- ☁️ Cloud deployment (AWS, Digital Ocean)
+- ☁️ Cloud deployment (AWS, DigitalOcean)
 - 🔒 Better authentication patterns and security
 - 🐍 Python for web scraping and automation
-
-</div>
+- 📈 Data analysis and data-driven decision-making
 
 ---
 
@@ -117,23 +139,29 @@ I've also built a few other things along the way: a chat app, some automation sc
 
 </div>
 
-<div align="left">
+If you're **hiring**, building something interesting, or just want to talk about code, I'm around.
 
-If you're **hiring**, building something interesting, or just want to talk about code, I'm around. I'm actively looking for opportunities where I can contribute and grow—whether that's an internship or a full-time gig.
+I'm actively looking for opportunities where I can contribute and grow — whether that's an internship or a full-time role.
 
-![GitHub](https://img.shields.io/badge/GitHub-%40Salwyn--Christopher-181717?style=for-the-badge&logo=github)
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Salwyn--Christopher-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Salwyn-Christopher)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live_Website-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://salwyn-portfolio.vercel.app/)
 
-**Feel free to check out my repos or reach out. Always happy to chat about web dev, projects, or just swap coding war stories!** 🚀
+**Feel free to check out my repositories or reach out. Always happy to chat about web development, projects, or just swap coding war stories!** 🚀
 
 </div>
 
 ---
 
-<img src="https://komarev.com/ghpvc/?username=Salwyn-Christopher&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-
-</div>
-
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%"/>
+
+<img src="https://komarev.com/ghpvc/?username=Salwyn-Christopher&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+
+<br/><br/>
+
+**Thanks for visiting my profile! Happy coding! 💙**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="Footer" />
+
 </div>
