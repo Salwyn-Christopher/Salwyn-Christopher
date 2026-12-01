@@ -33,21 +33,19 @@ I enjoy understanding how things work behind the scenes, whether it's improving 
 
 <br/>
 
-<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="GitHub Contribution Overview" width="98%" />
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="GitHub Contribution Overview" width="70%" />
 
 <br/>
 
-<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repositories per Language" width="49%" />
-<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most Used Commit Languages" width="49%" />
+<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repositories per Language" width="35%" />
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most Used Commit Languages" width="35%" />
 
 <br/>
 
-<img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Statistics" width="49%" />
-<img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Contribution Activity" width="49%" />
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Statistics" width="35%" />
+<img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Contribution Activity" width="35%" />
 
 </div>
-
----
 
 <div align="center">
 
