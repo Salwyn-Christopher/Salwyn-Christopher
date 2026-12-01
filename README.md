@@ -96,7 +96,6 @@ I enjoy understanding how things work behind the scenes, whether it's improving 
 
 <sub>TypeScript · Next.js · PostgreSQL · Postman · Docker · AWS</sub>
 
-
 <div align="center">
 
 <h3>🛠️ Tech Stack & Tools</h3>
