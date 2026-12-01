@@ -10,8 +10,6 @@ Building practical web applications, exploring data-driven solutions, and learni
 
 </div>
 
----
-
 <div align="center">
 
 ## 👨‍💻 About Me
