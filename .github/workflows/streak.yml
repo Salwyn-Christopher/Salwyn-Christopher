@@ -1,4 +1,5 @@
-name: Update Streak Stats
+
+name: Update GitHub Profile Stats
 
 on:
   schedule:
@@ -31,5 +32,13 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile/streak.svg
-          git commit -m "Update streak stats" || exit 0
+          git diff --cached --quiet || git commit -m "Update streak stats"
           git push
+
+      - name: GitHub-Profile-Summary-Cards
+        uses: vn7n24fzkq/github-profile-summary-cards@v0.13.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          AUTO_PUSH: true
