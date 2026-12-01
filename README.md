@@ -25,8 +25,6 @@ I enjoy understanding how things work behind the scenes, whether it's improving 
 - 💬 Happy to discuss React, Node.js, MongoDB, web development, and data analysis.
 - 📊 Open to entry-level opportunities in Software Development, Full-Stack Development, Data Analysis, and Business Analysis.
 
----
-
 <div align="center">
 
 ## 📊 GitHub Stats
