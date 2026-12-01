@@ -34,7 +34,7 @@ I enjoy understanding how things work behind the scenes, whether it's improving 
 
 ## 📊 GitHub Stats
 
-<img src="./profile/streak.svg" alt="GitHub Contribution Streak" width="70%" />
+<img src="./profile/streak.svg" alt="GitHub Contribution Streak" width="50%" />
 
 <br/>
 
