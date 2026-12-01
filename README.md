@@ -49,27 +49,57 @@ I enjoy understanding how things work behind the scenes, whether it's improving 
 
 <div align="center">
 
-## 🛠️ Tech Stack
 
-### Languages & Web Technologies
+<div align="center">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<h3>🛠️ Tech Stack & Tools</h3>
 
-### Frameworks & Libraries
+#### Languages & Web Technologies
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+<img src="https://skillicons.dev/icons?i=js,html,css&theme=dark" alt="JavaScript, HTML5, CSS3" height="45" />
 
-### Databases & Development Tools
+<sub>JavaScript · HTML5 · CSS3</sub>
 
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+#### Full-Stack Development
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,tailwind&theme=dark" alt="React, Node.js, Express.js, Tailwind CSS" height="45" />
+
+<sub>React · Node.js · Express.js · Tailwind CSS</sub>
+
+#### Databases & Developer Tools
+
+<img src="https://skillicons.dev/icons?i=mongodb,git,github,githubactions&theme=dark" alt="MongoDB, Git, GitHub, GitHub Actions" height="45" />
+
+<sub>MongoDB · Git · GitHub · GitHub Actions</sub>
+
+#### Data & Business Analytics
+
+<img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" height="45" />
+
+<br/>
+
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
+
+#### AI-Assisted Development
+
+![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-24292F?style=flat-square&logo=githubcopilot&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-181818?style=flat-square&logoColor=white)
+
+<sub>AI-assisted coding · Debugging · Prompt Engineering · Code Review</sub>
+
+#### Modern Development, Cloud & DevOps — Learning
+
+<img src="https://skillicons.dev/icons?i=ts,nextjs,postgres,postman,docker,aws&theme=dark" alt="TypeScript, Next.js, PostgreSQL, Postman, Docker, AWS" height="45" />
+
+<sub>TypeScript · Next.js · PostgreSQL · Postman · Docker · AWS</sub>
+
+</div>
 
 ### Currently Exploring
 
