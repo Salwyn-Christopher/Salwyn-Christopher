@@ -79,8 +79,6 @@ I enjoy understanding how things work behind the scenes, whether it's improving 
 
 </div>
 
----
-
 <div align="center">
 
 ## 💡 What I'm Working On
@@ -94,8 +92,6 @@ The idea is to go beyond price and product ratings by exploring questions such a
 Building this project has given me the opportunity to work on practical full-stack challenges, including MongoDB query optimization, authentication, backend architecture, and deployment.
 
 Alongside ethishop, I've worked on a chat application, automation scripts, and smaller utilities to explore different technologies and improve my development skills.
-
----
 
 <div align="center">
 
@@ -135,8 +131,6 @@ A personal website showcasing my projects, technical skills, and professional ba
 
 </div>
 
----
-
 <div align="center">
 
 ## 🔥 What I'm Learning
@@ -152,9 +146,7 @@ I'm currently focusing on strengthening my technical foundations and gaining mor
 - 🐍 Python for automation and web scraping
 - 📈 Data analysis and data-driven decision-making
 - ⚙️ CI/CD and DevOps fundamentals
-
----
-
+- 
 <div align="center">
 
 ## 💬 Let's Connect!
@@ -173,8 +165,6 @@ Whether you're hiring, working on an interesting project, or interested in discu
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL_ADDRESS)
 
 </div>
-
----
 
 <div align="center">
 
