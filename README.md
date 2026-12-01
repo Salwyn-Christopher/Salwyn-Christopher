@@ -11,7 +11,7 @@ Building practical web applications, exploring data-driven solutions, and learni
 
 </div>
 
----
+ 
 
 <div align="center">
 
@@ -28,7 +28,7 @@ I enjoy understanding how things work behind the scenes, whether it's improving 
 - 💬 Happy to discuss React, Node.js, MongoDB, web development, and data analysis.
 - 📊 Open to entry-level opportunities in Software Development, Full-Stack Development, Data Analysis, and Business Analysis.
 
----
+ 
 
 <div align="center">
 
@@ -52,7 +52,7 @@ I enjoy understanding how things work behind the scenes, whether it's improving 
 
 </div>
 
----
+ 
 
 <div align="center">
 
@@ -86,7 +86,7 @@ I enjoy understanding how things work behind the scenes, whether it's improving 
 
 </div>
 
----
+ 
 
 <div align="center">
 
@@ -102,7 +102,7 @@ Building this project has given me the opportunity to work on practical full-sta
 
 Alongside ethishop, I've worked on a chat application, automation scripts, and smaller utilities to explore different technologies and improve my development skills.
 
----
+ 
 
 <div align="center">
 
@@ -142,7 +142,7 @@ A personal website showcasing my projects, technical skills, and professional ba
 
 </div>
 
----
+ 
 
 <div align="center">
 
@@ -160,7 +160,7 @@ I'm currently focusing on strengthening my technical foundations and gaining mor
 - 📈 Data analysis and data-driven decision-making
 - ⚙️ CI/CD and DevOps fundamentals
 
----
+ 
 
 <div align="center">
 
@@ -181,7 +181,7 @@ Whether you're hiring, working on an interesting project, or interested in discu
 
 </div>
 
----
+ 
 
 <div align="center">
 
