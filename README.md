@@ -2,7 +2,7 @@
 
 # Hey there, I'm Salwyn Christopher 👋
 
-### B.Tech Computer Science Graduate | Full-Stack Developer | Data Analyst
+### B.Tech Computer Science Graduate | Full-Stack Developer | Data Analyst | Business Analyst
 
 Building practical web applications, exploring data-driven solutions, and learning through hands-on projects.
 
